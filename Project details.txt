@@ -1,0 +1,12 @@
+
+
+>> Install and configure mysql database.
+
+>> Projected set up to run on external tomcat  or any other server. 
+	(excluded embeddd tomcat and included packaging tag in pom for war file and extended springinitializer class)
+	
+>>  use below URL if deploying app in external tomcate.  
+http://localhost:8080/Spr_todo_app-0.0.1-SNAPSHOT/
+
+
+>>You can change app name in URL by crating one context.xml and placing in config/localhost in apacheotmcat
